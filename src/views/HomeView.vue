@@ -19,7 +19,7 @@ const openMyResume = () => {
     >
       <h1 class="text-4xl lg:text-7xl font-extrabold w-auto text-center">Rafli Haidar Nashif</h1>
 
-      <h3 class="text-2xl lg:text-3xl text-base-green font-bold">Full-stack Developer</h3>
+      <h3 class="text-2xl lg:text-3xl text-base-green font-bold">Software Engineer</h3>
 
       <section class="lg:w-full left-0 w-[90%] gap-x-5 flex lg:justify-center justify-center">
         <SocialIcon
